@@ -19,4 +19,4 @@ Full-stack web developer from Egypt. I build web applications end to end: Angula
 
 ## Contact
 
-LinkedIn: [mohamedr-khater209](https://www.linkedin.com/in/mohamedr-khater209)
+LinkedIn: [mohamed reda khater](https://www.linkedin.com/in/eng-mohamed-reda-khater/)
